@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "@react-native-async-storage/async-storage": "*",
+    "react-native-url-polyfill": "^2.0.0",
+    "@react-navigation/native": "^7.0.0",
+    "@react-navigation/bottom-tabs": "^7.0.0",
+    "react-native-screens": "*",
+    "react-native-safe-area-context": "*"
+  }
+}
