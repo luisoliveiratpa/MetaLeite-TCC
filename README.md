@@ -33,8 +33,8 @@ Muitos pequenos e médios produtores de leite ainda controlam rebanho, vacinas, 
 1. Crie um projeto gratuito no [Supabase](https://supabase.com).
 2. No **SQL Editor** do Supabase, execute o arquivo `banco_de_dados/01_banco_metaleite.sql`. Ele cria todas as tabelas, as regras de segurança (RLS) e o gatilho de cadastro de usuário.
    - Os arquivos `02` a `05` são atualizações para quem já tinha uma versão anterior do banco. Em uma instalação nova, não são necessários.
-3. Em **Settings → API**, copie a *Project URL* e a *anon public key*.
-4. Crie um projeto no [Expo Snack](https://snack.expo.dev) (SDK 54) e copie os arquivos `.js` e o `package.json` deste repositório.
+3. Em **Settings → API**, copie a *Project URL* e a *Publishable key*.
+4. Crie um projeto no [Expo Snack](https://snack.expo.dev) (SDK 54) e copie para ele os arquivos .js e o package.json deste repositório. Crie também a pasta assets no Snack e envie nela o arquivo logo.png da pasta assets deste repositório.
 5. No arquivo `supabase.js`, substitua os valores de exemplo pela URL e pela chave do seu projeto.
 6. Execute no emulador Android do Snack ou no aplicativo Expo Go.
 
